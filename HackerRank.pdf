@@ -1,0 +1,4812 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 10
+/Kids [ 4 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 5882
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.066667 0.094118 0.12549 rg
+n
+0 561.2756 841.8898 34 re
+f*
+1 1 1 rg
+BT
+/F2 13 Tf
+15.6 TL
+ET
+BT
+1 0 0 1 20 573.2756 Tm
+(HackerRank) Tj
+T*
+ET
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 105 574.2756 Tm
+(\174   Prepare     C     Introduction) Tj
+T*
+ET
+0.866667 0.898039 0.92549 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 816.1138 574.2756 Tm
+(C) Tj
+T*
+ET
+1 1 1 rg
+n
+20 45 330 500.2756 re
+B*
+0.980392 0.984314 0.988235 rg
+n
+365 45 456.8898 500.2756 re
+B*
+0.352941 0.396078 0.439216 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 36 530.2756 Tm
+(Problem) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 507.2756 Tm
+(Objective) Tj
+T*
+ET
+BT
+/F1 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 36 491.2756 Tm
+(Read an integer and print its largest prime factor\056) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 469.2756 Tm
+(Task) Tj
+T*
+ET
+BT
+/F1 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 36 453.2756 Tm
+(Find the largest prime factor of a given number\056) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 429.2756 Tm
+(Sample input) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 416.2756 Tm
+(100) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 396.2756 Tm
+(Expected output) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 383.2756 Tm
+(5) Tj
+T*
+ET
+0.352941 0.396078 0.439216 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 381 530.2756 Tm
+(Program 1 \227 C editor) Tj
+T*
+ET
+1 1 1 rg
+n
+375 80 436.8898 435.2756 re
+B*
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 504.2756 Tm
+(1) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 504.2756 Tm
+(\043include \074stdio\056h\076) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 494.2716 Tm
+(2) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 494.2716 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 484.2676 Tm
+(3) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 484.2676 Tm
+(int main\050\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 474.2636 Tm
+(4) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 474.2636 Tm
+(\173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 464.2596 Tm
+(5) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 464.2596 Tm
+(    int n\054 i\054 largest \075 0\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 454.2556 Tm
+(6) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 454.2556 Tm
+(    scanf\050\042\045d\042\054 \046n\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 444.2516 Tm
+(7) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 444.2516 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 434.2476 Tm
+(8) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 434.2476 Tm
+(    for\050i \075 2\073 i \074\075 n\073 i\053\053\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 424.2436 Tm
+(9) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 424.2436 Tm
+(    \173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 414.2396 Tm
+(10) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 414.2396 Tm
+(        while\050n \045 i \075\075 0\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 404.2356 Tm
+(11) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 404.2356 Tm
+(        \173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 394.2316 Tm
+(12) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 394.2316 Tm
+(            largest \075 i\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 384.2276 Tm
+(13) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 384.2276 Tm
+(            n \075 n \057 i\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 374.2236 Tm
+(14) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 374.2236 Tm
+(        \175) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 364.2196 Tm
+(15) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 364.2196 Tm
+(    \175) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 354.2156 Tm
+(16) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 354.2156 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 344.2116 Tm
+(17) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 344.2116 Tm
+(    printf\050\042\045d\042\054 largest\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 334.2076 Tm
+(18) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 334.2076 Tm
+(    return 0\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 324.2036 Tm
+(19) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 324.2036 Tm
+(\175) Tj
+T*
+ET
+0.94902 0.956863 0.964706 rg
+n
+375 52 436.8898 22 re
+f*
+0.294118 0.333333 0.388235 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 385 60 Tm
+(Upload Code as File) Tj
+T*
+ET
+BT
+1 0 0 1 515 60 Tm
+/F4 8 Tf
+9.6 TL
+(3) Tj
+/F1 8 Tf
+9.6 TL
+(  Test against custom input) Tj
+T*
+ET
+BT
+1 0 0 1 763.8738 60 Tm
+(Run Code) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 18 12 Tm
+() Tj
+T*
+ET
+BT
+1 0 0 1 801.7068 12 Tm
+(Page 1) Tj
+T*
+ET
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /ZapfDingbats
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Courier-Bold
+/Encoding /WinAnsiEncoding
+/Name /F5
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Length 1454
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.066667 0.094118 0.12549 rg
+n
+0 561.2756 841.8898 34 re
+f*
+1 1 1 rg
+BT
+/F2 13 Tf
+15.6 TL
+ET
+BT
+1 0 0 1 20 573.2756 Tm
+(HackerRank) Tj
+T*
+ET
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 105 574.2756 Tm
+(\174   Prepare     C     Introduction) Tj
+T*
+ET
+0.866667 0.898039 0.92549 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 816.1138 574.2756 Tm
+(C) Tj
+T*
+ET
+1 1 1 rg
+n
+20 45 801.8898 500.2756 re
+B*
+0.086275 0.513725 0.290196 rg
+BT
+/F2 17 Tf
+20.4 TL
+ET
+BT
+1 0 0 1 48 513.2756 Tm
+(Compilation Successful) Tj
+T*
+ET
+0.356863 0.396078 0.439216 rg
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 48 496.2756 Tm
+(Sample run \227 compare this result with your own HackerRank run) Tj
+T*
+ET
+0.968627 0.976471 0.984314 rg
+n
+48 92 745.8898 375.2756 re
+B*
+0.247059 0.282353 0.321569 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 68 450.2756 Tm
+(Input \050stdin\051) Tj
+T*
+ET
+BT
+/F3 10 Tf
+12 TL
+ET
+0.133333 0.133333 0.133333 rg
+BT
+1 0 0 1 75 430.2756 Tm
+(100) Tj
+T*
+ET
+0.247059 0.282353 0.321569 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 68 350.2756 Tm
+(Your Output \050stdout\051) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 328.2756 Tm
+(5) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 68 65 Tm
+(Use Run Code in HackerRank to generate the genuine execution result for submission\056) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 18 12 Tm
+() Tj
+T*
+ET
+BT
+1 0 0 1 801.7068 12 Tm
+(Page 2) Tj
+T*
+ET
+
+endstream
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 8306
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.066667 0.094118 0.12549 rg
+n
+0 561.2756 841.8898 34 re
+f*
+1 1 1 rg
+BT
+/F2 13 Tf
+15.6 TL
+ET
+BT
+1 0 0 1 20 573.2756 Tm
+(HackerRank) Tj
+T*
+ET
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 105 574.2756 Tm
+(\174   Prepare     C     Introduction) Tj
+T*
+ET
+0.866667 0.898039 0.92549 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 816.1138 574.2756 Tm
+(C) Tj
+T*
+ET
+1 1 1 rg
+n
+20 45 330 500.2756 re
+B*
+0.980392 0.984314 0.988235 rg
+n
+365 45 456.8898 500.2756 re
+B*
+0.352941 0.396078 0.439216 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 36 530.2756 Tm
+(Problem) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 507.2756 Tm
+(Objective) Tj
+T*
+ET
+BT
+/F1 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 36 491.2756 Tm
+(Read the number of rows and print a diamond pattern using numbers\056) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 469.2756 Tm
+(Task) Tj
+T*
+ET
+BT
+/F1 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 36 453.2756 Tm
+(Print a diamond pattern using numbers instead of stars\056) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 429.2756 Tm
+(Sample input) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 416.2756 Tm
+(4) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 396.2756 Tm
+(Expected output) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 383.2756 Tm
+(   1) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 371.2756 Tm
+(  1 2) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 359.2756 Tm
+( 1 2 3) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 347.2756 Tm
+(1 2 3 4) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 335.2756 Tm
+( 1 2 3) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 323.2756 Tm
+(  1 2) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 311.2756 Tm
+(   1) Tj
+T*
+ET
+0.352941 0.396078 0.439216 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 381 530.2756 Tm
+(Program 2 \227 C editor) Tj
+T*
+ET
+1 1 1 rg
+n
+375 80 436.8898 435.2756 re
+B*
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 504.2756 Tm
+(1) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 504.2756 Tm
+(\043include \074stdio\056h\076) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 494.2716 Tm
+(2) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 494.2716 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 484.2676 Tm
+(3) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 484.2676 Tm
+(int main\050\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 474.2636 Tm
+(4) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 474.2636 Tm
+(\173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 464.2596 Tm
+(5) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 464.2596 Tm
+(    int n\054 i\054 j\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 454.2556 Tm
+(6) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 454.2556 Tm
+(    scanf\050\042\045d\042\054 \046n\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 444.2516 Tm
+(7) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 444.2516 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 434.2476 Tm
+(8) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 434.2476 Tm
+(    for\050i \075 1\073 i \074\075 n\073 i\053\053\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 424.2436 Tm
+(9) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 424.2436 Tm
+(    \173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 414.2396 Tm
+(10) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 414.2396 Tm
+(        for\050j \075 i\073 j \074 n\073 j\053\053\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 404.2356 Tm
+(11) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 404.2356 Tm
+(            printf\050\042 \042\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 394.2316 Tm
+(12) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 394.2316 Tm
+(        for\050j \075 1\073 j \074\075 i\073 j\053\053\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 384.2276 Tm
+(13) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 384.2276 Tm
+(            printf\050\042\045d \042\054 j\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 374.2236 Tm
+(14) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 374.2236 Tm
+(        printf\050\042\134n\042\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 364.2196 Tm
+(15) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 364.2196 Tm
+(    \175) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 354.2156 Tm
+(16) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 354.2156 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 344.2116 Tm
+(17) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 344.2116 Tm
+(    for\050i \075 n \055 1\073 i \076\075 1\073 i\055\055\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 334.2076 Tm
+(18) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 334.2076 Tm
+(    \173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 324.2036 Tm
+(19) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 324.2036 Tm
+(        for\050j \075 n\073 j \076 i\073 j\055\055\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 314.1996 Tm
+(20) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 314.1996 Tm
+(            printf\050\042 \042\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 304.1956 Tm
+(21) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 304.1956 Tm
+(        for\050j \075 1\073 j \074\075 i\073 j\053\053\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 294.1916 Tm
+(22) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 294.1916 Tm
+(            printf\050\042\045d \042\054 j\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 284.1876 Tm
+(23) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 284.1876 Tm
+(        printf\050\042\134n\042\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 274.1836 Tm
+(24) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 274.1836 Tm
+(    \175) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 264.1796 Tm
+(25) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 264.1796 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 254.1756 Tm
+(26) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 254.1756 Tm
+(    return 0\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 244.1716 Tm
+(27) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 244.1716 Tm
+(\175) Tj
+T*
+ET
+0.94902 0.956863 0.964706 rg
+n
+375 52 436.8898 22 re
+f*
+0.294118 0.333333 0.388235 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 385 60 Tm
+(Upload Code as File) Tj
+T*
+ET
+BT
+1 0 0 1 515 60 Tm
+/F4 8 Tf
+9.6 TL
+(3) Tj
+/F1 8 Tf
+9.6 TL
+(  Test against custom input) Tj
+T*
+ET
+BT
+1 0 0 1 763.8738 60 Tm
+(Run Code) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 18 12 Tm
+() Tj
+T*
+ET
+BT
+1 0 0 1 801.7068 12 Tm
+(Page 3) Tj
+T*
+ET
+
+endstream
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 2028
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.066667 0.094118 0.12549 rg
+n
+0 561.2756 841.8898 34 re
+f*
+1 1 1 rg
+BT
+/F2 13 Tf
+15.6 TL
+ET
+BT
+1 0 0 1 20 573.2756 Tm
+(HackerRank) Tj
+T*
+ET
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 105 574.2756 Tm
+(\174   Prepare     C     Introduction) Tj
+T*
+ET
+0.866667 0.898039 0.92549 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 816.1138 574.2756 Tm
+(C) Tj
+T*
+ET
+1 1 1 rg
+n
+20 45 801.8898 500.2756 re
+B*
+0.086275 0.513725 0.290196 rg
+BT
+/F2 17 Tf
+20.4 TL
+ET
+BT
+1 0 0 1 48 513.2756 Tm
+(Compilation Successful) Tj
+T*
+ET
+0.356863 0.396078 0.439216 rg
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 48 496.2756 Tm
+(Sample run \227 compare this result with your own HackerRank run) Tj
+T*
+ET
+0.968627 0.976471 0.984314 rg
+n
+48 92 745.8898 375.2756 re
+B*
+0.247059 0.282353 0.321569 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 68 450.2756 Tm
+(Input \050stdin\051) Tj
+T*
+ET
+BT
+/F3 10 Tf
+12 TL
+ET
+0.133333 0.133333 0.133333 rg
+BT
+1 0 0 1 75 430.2756 Tm
+(4) Tj
+T*
+ET
+0.247059 0.282353 0.321569 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 68 350.2756 Tm
+(Your Output \050stdout\051) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 328.2756 Tm
+(   1) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 312.2756 Tm
+(  1 2) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 296.2756 Tm
+( 1 2 3) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 280.2756 Tm
+(1 2 3 4) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 264.2756 Tm
+( 1 2 3) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 248.2756 Tm
+(  1 2) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 232.2756 Tm
+(   1) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 68 65 Tm
+(Use Run Code in HackerRank to generate the genuine execution result for submission\056) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 18 12 Tm
+() Tj
+T*
+ET
+BT
+1 0 0 1 801.7068 12 Tm
+(Page 4) Tj
+T*
+ET
+
+endstream
+endobj
+18 0 obj
+<<
+/Contents 19 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+19 0 obj
+<<
+/Length 5555
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.066667 0.094118 0.12549 rg
+n
+0 561.2756 841.8898 34 re
+f*
+1 1 1 rg
+BT
+/F2 13 Tf
+15.6 TL
+ET
+BT
+1 0 0 1 20 573.2756 Tm
+(HackerRank) Tj
+T*
+ET
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 105 574.2756 Tm
+(\174   Prepare     C     Introduction) Tj
+T*
+ET
+0.866667 0.898039 0.92549 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 816.1138 574.2756 Tm
+(C) Tj
+T*
+ET
+1 1 1 rg
+n
+20 45 330 500.2756 re
+B*
+0.980392 0.984314 0.988235 rg
+n
+365 45 456.8898 500.2756 re
+B*
+0.352941 0.396078 0.439216 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 36 530.2756 Tm
+(Problem) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 507.2756 Tm
+(Objective) Tj
+T*
+ET
+BT
+/F1 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 36 491.2756 Tm
+(The array contains distinct values from 1 to N\054 with one value missing\056 Print the) Tj
+T*
+ET
+BT
+1 0 0 1 36 479.2756 Tm
+(missing value\056) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 457.2756 Tm
+(Task) Tj
+T*
+ET
+BT
+/F1 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 36 441.2756 Tm
+(Find the missing number from an array containing distinct numbers from 1 to) Tj
+T*
+ET
+BT
+1 0 0 1 36 429.2756 Tm
+(N\056) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 405.2756 Tm
+(Sample input) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 392.2756 Tm
+(5) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 380.2756 Tm
+(1 2 4 5) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 360.2756 Tm
+(Expected output) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 347.2756 Tm
+(3) Tj
+T*
+ET
+0.352941 0.396078 0.439216 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 381 530.2756 Tm
+(Program 3 \227 C editor) Tj
+T*
+ET
+1 1 1 rg
+n
+375 80 436.8898 435.2756 re
+B*
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 504.2756 Tm
+(1) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 504.2756 Tm
+(\043include \074stdio\056h\076) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 494.2716 Tm
+(2) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 494.2716 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 484.2676 Tm
+(3) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 484.2676 Tm
+(int main\050\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 474.2636 Tm
+(4) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 474.2636 Tm
+(\173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 464.2596 Tm
+(5) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 464.2596 Tm
+(    int n\054 a\133100\135\054 i\054 sum \075 0\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 454.2556 Tm
+(6) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 454.2556 Tm
+(    scanf\050\042\045d\042\054 \046n\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 444.2516 Tm
+(7) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 444.2516 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 434.2476 Tm
+(8) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 434.2476 Tm
+(    for\050i \075 0\073 i \074 n \055 1\073 i\053\053\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 424.2436 Tm
+(9) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 424.2436 Tm
+(    \173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 414.2396 Tm
+(10) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 414.2396 Tm
+(        scanf\050\042\045d\042\054 \046a\133i\135\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 404.2356 Tm
+(11) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 404.2356 Tm
+(        sum \075 sum \053 a\133i\135\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 394.2316 Tm
+(12) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 394.2316 Tm
+(    \175) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 384.2276 Tm
+(13) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 384.2276 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 374.2236 Tm
+(14) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 374.2236 Tm
+(    printf\050\042\045d\042\054 n \052 \050n \053 1\051 \057 2 \055 sum\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 364.2196 Tm
+(15) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 364.2196 Tm
+(    return 0\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 354.2156 Tm
+(16) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 354.2156 Tm
+(\175) Tj
+T*
+ET
+0.94902 0.956863 0.964706 rg
+n
+375 52 436.8898 22 re
+f*
+0.294118 0.333333 0.388235 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 385 60 Tm
+(Upload Code as File) Tj
+T*
+ET
+BT
+1 0 0 1 515 60 Tm
+/F4 8 Tf
+9.6 TL
+(3) Tj
+/F1 8 Tf
+9.6 TL
+(  Test against custom input) Tj
+T*
+ET
+BT
+1 0 0 1 763.8738 60 Tm
+(Run Code) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 18 12 Tm
+() Tj
+T*
+ET
+BT
+1 0 0 1 801.7068 12 Tm
+(Page 5) Tj
+T*
+ET
+
+endstream
+endobj
+20 0 obj
+<<
+/Contents 21 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+21 0 obj
+<<
+/Length 1549
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.066667 0.094118 0.12549 rg
+n
+0 561.2756 841.8898 34 re
+f*
+1 1 1 rg
+BT
+/F2 13 Tf
+15.6 TL
+ET
+BT
+1 0 0 1 20 573.2756 Tm
+(HackerRank) Tj
+T*
+ET
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 105 574.2756 Tm
+(\174   Prepare     C     Introduction) Tj
+T*
+ET
+0.866667 0.898039 0.92549 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 816.1138 574.2756 Tm
+(C) Tj
+T*
+ET
+1 1 1 rg
+n
+20 45 801.8898 500.2756 re
+B*
+0.086275 0.513725 0.290196 rg
+BT
+/F2 17 Tf
+20.4 TL
+ET
+BT
+1 0 0 1 48 513.2756 Tm
+(Compilation Successful) Tj
+T*
+ET
+0.356863 0.396078 0.439216 rg
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 48 496.2756 Tm
+(Sample run \227 compare this result with your own HackerRank run) Tj
+T*
+ET
+0.968627 0.976471 0.984314 rg
+n
+48 92 745.8898 375.2756 re
+B*
+0.247059 0.282353 0.321569 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 68 450.2756 Tm
+(Input \050stdin\051) Tj
+T*
+ET
+BT
+/F3 10 Tf
+12 TL
+ET
+0.133333 0.133333 0.133333 rg
+BT
+1 0 0 1 75 430.2756 Tm
+(5) Tj
+T*
+ET
+BT
+/F3 10 Tf
+12 TL
+ET
+0.133333 0.133333 0.133333 rg
+BT
+1 0 0 1 75 414.2756 Tm
+(1 2 4 5) Tj
+T*
+ET
+0.247059 0.282353 0.321569 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 68 350.2756 Tm
+(Your Output \050stdout\051) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 328.2756 Tm
+(3) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 68 65 Tm
+(Use Run Code in HackerRank to generate the genuine execution result for submission\056) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 18 12 Tm
+() Tj
+T*
+ET
+BT
+1 0 0 1 801.7068 12 Tm
+(Page 6) Tj
+T*
+ET
+
+endstream
+endobj
+22 0 obj
+<<
+/Contents 23 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+23 0 obj
+<<
+/Length 7190
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.066667 0.094118 0.12549 rg
+n
+0 561.2756 841.8898 34 re
+f*
+1 1 1 rg
+BT
+/F2 13 Tf
+15.6 TL
+ET
+BT
+1 0 0 1 20 573.2756 Tm
+(HackerRank) Tj
+T*
+ET
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 105 574.2756 Tm
+(\174   Prepare     C     Introduction) Tj
+T*
+ET
+0.866667 0.898039 0.92549 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 816.1138 574.2756 Tm
+(C) Tj
+T*
+ET
+1 1 1 rg
+n
+20 45 330 500.2756 re
+B*
+0.980392 0.984314 0.988235 rg
+n
+365 45 456.8898 500.2756 re
+B*
+0.352941 0.396078 0.439216 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 36 530.2756 Tm
+(Problem) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 507.2756 Tm
+(Objective) Tj
+T*
+ET
+BT
+/F1 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 36 491.2756 Tm
+(Read a square matrix and check whether it is equal to its transpose\056) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 469.2756 Tm
+(Task) Tj
+T*
+ET
+BT
+/F1 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 36 453.2756 Tm
+(Check whether a matrix is symmetric\056) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 429.2756 Tm
+(Sample input) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 416.2756 Tm
+(3) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 404.2756 Tm
+(1 2 3) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 392.2756 Tm
+(2 4 5) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 380.2756 Tm
+(3 5 6) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 360.2756 Tm
+(Expected output) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 347.2756 Tm
+(Symmetric) Tj
+T*
+ET
+0.352941 0.396078 0.439216 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 381 530.2756 Tm
+(Program 4 \227 C editor) Tj
+T*
+ET
+1 1 1 rg
+n
+375 80 436.8898 435.2756 re
+B*
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 504.2756 Tm
+(1) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 504.2756 Tm
+(\043include \074stdio\056h\076) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 494.2716 Tm
+(2) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 494.2716 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 484.2676 Tm
+(3) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 484.2676 Tm
+(int main\050\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 474.2636 Tm
+(4) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 474.2636 Tm
+(\173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 464.2596 Tm
+(5) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 464.2596 Tm
+(    int a\13310\135\13310\135\054 n\054 i\054 j\054 flag \075 1\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 454.2556 Tm
+(6) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 454.2556 Tm
+(    scanf\050\042\045d\042\054 \046n\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 444.2516 Tm
+(7) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 444.2516 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 434.2476 Tm
+(8) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 434.2476 Tm
+(    for\050i \075 0\073 i \074 n\073 i\053\053\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 398.6632 424.2436 Tm
+(9) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 424.2436 Tm
+(        for\050j \075 0\073 j \074 n\073 j\053\053\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 414.2396 Tm
+(10) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 414.2396 Tm
+(            scanf\050\042\045d\042\054 \046a\133i\135\133j\135\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 404.2356 Tm
+(11) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 404.2356 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 394.2316 Tm
+(12) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 394.2316 Tm
+(    for\050i \075 0\073 i \074 n\073 i\053\053\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 384.2276 Tm
+(13) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 384.2276 Tm
+(        for\050j \075 0\073 j \074 n\073 j\053\053\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 374.2236 Tm
+(14) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 374.2236 Tm
+(            if\050a\133i\135\133j\135 \041\075 a\133j\135\133i\135\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 364.2196 Tm
+(15) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 364.2196 Tm
+(                flag \075 0\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 354.2156 Tm
+(16) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 354.2156 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 344.2116 Tm
+(17) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 344.2116 Tm
+(    if\050flag \075\075 1\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 334.2076 Tm
+(18) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 334.2076 Tm
+(        printf\050\042Symmetric\042\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 324.2036 Tm
+(19) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 324.2036 Tm
+(    else) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 314.1996 Tm
+(20) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 314.1996 Tm
+(        printf\050\042Not Symmetric\042\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 304.1956 Tm
+(21) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 304.1956 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 294.1916 Tm
+(22) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 294.1916 Tm
+(    return 0\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 394.3264 284.1876 Tm
+(23) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 413 284.1876 Tm
+(\175) Tj
+T*
+ET
+0.94902 0.956863 0.964706 rg
+n
+375 52 436.8898 22 re
+f*
+0.294118 0.333333 0.388235 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 385 60 Tm
+(Upload Code as File) Tj
+T*
+ET
+BT
+1 0 0 1 515 60 Tm
+/F4 8 Tf
+9.6 TL
+(3) Tj
+/F1 8 Tf
+9.6 TL
+(  Test against custom input) Tj
+T*
+ET
+BT
+1 0 0 1 763.8738 60 Tm
+(Run Code) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 18 12 Tm
+() Tj
+T*
+ET
+BT
+1 0 0 1 801.7068 12 Tm
+(Page 7) Tj
+T*
+ET
+
+endstream
+endobj
+24 0 obj
+<<
+/Contents 25 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+25 0 obj
+<<
+/Length 1745
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.066667 0.094118 0.12549 rg
+n
+0 561.2756 841.8898 34 re
+f*
+1 1 1 rg
+BT
+/F2 13 Tf
+15.6 TL
+ET
+BT
+1 0 0 1 20 573.2756 Tm
+(HackerRank) Tj
+T*
+ET
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 105 574.2756 Tm
+(\174   Prepare     C     Introduction) Tj
+T*
+ET
+0.866667 0.898039 0.92549 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 816.1138 574.2756 Tm
+(C) Tj
+T*
+ET
+1 1 1 rg
+n
+20 45 801.8898 500.2756 re
+B*
+0.086275 0.513725 0.290196 rg
+BT
+/F2 17 Tf
+20.4 TL
+ET
+BT
+1 0 0 1 48 513.2756 Tm
+(Compilation Successful) Tj
+T*
+ET
+0.356863 0.396078 0.439216 rg
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 48 496.2756 Tm
+(Sample run \227 compare this result with your own HackerRank run) Tj
+T*
+ET
+0.968627 0.976471 0.984314 rg
+n
+48 92 745.8898 375.2756 re
+B*
+0.247059 0.282353 0.321569 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 68 450.2756 Tm
+(Input \050stdin\051) Tj
+T*
+ET
+BT
+/F3 10 Tf
+12 TL
+ET
+0.133333 0.133333 0.133333 rg
+BT
+1 0 0 1 75 430.2756 Tm
+(3) Tj
+T*
+ET
+BT
+/F3 10 Tf
+12 TL
+ET
+0.133333 0.133333 0.133333 rg
+BT
+1 0 0 1 75 414.2756 Tm
+(1 2 3) Tj
+T*
+ET
+BT
+/F3 10 Tf
+12 TL
+ET
+0.133333 0.133333 0.133333 rg
+BT
+1 0 0 1 75 398.2756 Tm
+(2 4 5) Tj
+T*
+ET
+BT
+/F3 10 Tf
+12 TL
+ET
+0.133333 0.133333 0.133333 rg
+BT
+1 0 0 1 75 382.2756 Tm
+(3 5 6) Tj
+T*
+ET
+0.247059 0.282353 0.321569 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 68 350.2756 Tm
+(Your Output \050stdout\051) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 328.2756 Tm
+(Symmetric) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 68 65 Tm
+(Use Run Code in HackerRank to generate the genuine execution result for submission\056) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 18 12 Tm
+() Tj
+T*
+ET
+BT
+1 0 0 1 801.7068 12 Tm
+(Page 8) Tj
+T*
+ET
+
+endstream
+endobj
+26 0 obj
+<<
+/Contents 27 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+27 0 obj
+<<
+/Length 13124
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.066667 0.094118 0.12549 rg
+n
+0 561.2756 841.8898 34 re
+f*
+1 1 1 rg
+BT
+/F2 13 Tf
+15.6 TL
+ET
+BT
+1 0 0 1 20 573.2756 Tm
+(HackerRank) Tj
+T*
+ET
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 105 574.2756 Tm
+(\174   Prepare     C     Introduction) Tj
+T*
+ET
+0.866667 0.898039 0.92549 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 816.1138 574.2756 Tm
+(C) Tj
+T*
+ET
+1 1 1 rg
+n
+20 45 330 500.2756 re
+B*
+0.980392 0.984314 0.988235 rg
+n
+365 45 456.8898 500.2756 re
+B*
+0.352941 0.396078 0.439216 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 36 530.2756 Tm
+(Problem) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 507.2756 Tm
+(Objective) Tj
+T*
+ET
+BT
+/F1 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 36 491.2756 Tm
+(Create user\055defined versions of the three string functions and demonstrate) Tj
+T*
+ET
+BT
+1 0 0 1 36 479.2756 Tm
+(them\056) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 457.2756 Tm
+(Task) Tj
+T*
+ET
+BT
+/F1 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 36 441.2756 Tm
+(Implement your own strlen\050\051\054 strcpy\050\051\054 and strcmp\050\051 functions\056) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 417.2756 Tm
+(Sample input) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 404.2756 Tm
+(hello) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 392.2756 Tm
+(hello) Tj
+T*
+ET
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 36 372.2756 Tm
+(Expected output) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 359.2756 Tm
+(Length \075 5) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 347.2756 Tm
+(Copied string \075 hello) Tj
+T*
+ET
+BT
+/F3 8 Tf
+9.6 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 40 335.2756 Tm
+(Strings are equal) Tj
+T*
+ET
+0.352941 0.396078 0.439216 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 381 530.2756 Tm
+(Program 5 \227 C editor) Tj
+T*
+ET
+1 1 1 rg
+n
+375 80 436.8898 435.2756 re
+B*
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 399.0982 504.2756 Tm
+(1) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 504.2756 Tm
+(\043include \074stdio\056h\076) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 399.0982 495.2261 Tm
+(2) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 495.2261 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 399.0982 486.1767 Tm
+(3) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 486.1767 Tm
+(int my\137strlen\050char s\133\135\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 399.0982 477.1272 Tm
+(4) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 477.1272 Tm
+(\173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 399.0982 468.0777 Tm
+(5) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 468.0777 Tm
+(    int i \075 0\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 399.0982 459.0282 Tm
+(6) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 459.0282 Tm
+(    while\050s\133i\135 \041\075 \047\1340\047\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 399.0982 449.9788 Tm
+(7) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 449.9788 Tm
+(        i\053\053\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 399.0982 440.9293 Tm
+(8) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 440.9293 Tm
+(    return i\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 399.0982 431.8798 Tm
+(9) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 431.8798 Tm
+(\175) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 422.8304 Tm
+(10) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 422.8304 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 413.7809 Tm
+(11) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 413.7809 Tm
+(void my\137strcpy\050char d\133\135\054 char s\133\135\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 404.7314 Tm
+(12) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 404.7314 Tm
+(\173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 395.682 Tm
+(13) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 395.682 Tm
+(    int i \075 0\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 386.6325 Tm
+(14) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 386.6325 Tm
+(    while\050s\133i\135 \041\075 \047\1340\047\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 377.583 Tm
+(15) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 377.583 Tm
+(    \173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 368.5336 Tm
+(16) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 368.5336 Tm
+(        d\133i\135 \075 s\133i\135\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 359.4841 Tm
+(17) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 359.4841 Tm
+(        i\053\053\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 350.4346 Tm
+(18) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 350.4346 Tm
+(    \175) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 341.3851 Tm
+(19) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 341.3851 Tm
+(    d\133i\135 \075 \047\1340\047\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 332.3357 Tm
+(20) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 332.3357 Tm
+(\175) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 323.2862 Tm
+(21) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 323.2862 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 314.2367 Tm
+(22) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 314.2367 Tm
+(int my\137strcmp\050char s1\133\135\054 char s2\133\135\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 305.1873 Tm
+(23) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 305.1873 Tm
+(\173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 296.1378 Tm
+(24) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 296.1378 Tm
+(    int i \075 0\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 287.0883 Tm
+(25) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 287.0883 Tm
+(    while\050s1\133i\135 \075\075 s2\133i\135 \046\046 s1\133i\135 \041\075 \047\1340\047\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 278.0389 Tm
+(26) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 278.0389 Tm
+(        i\053\053\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 268.9894 Tm
+(27) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 268.9894 Tm
+(    return s1\133i\135 \055 s2\133i\135\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 259.9399 Tm
+(28) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 259.9399 Tm
+(\175) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 250.8904 Tm
+(29) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 250.8904 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 241.841 Tm
+(30) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 241.841 Tm
+(int main\050\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 232.7915 Tm
+(31) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 232.7915 Tm
+(\173) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 223.742 Tm
+(32) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 223.742 Tm
+(    char s1\133100\135\054 s2\133100\135\054 d\133100\135\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 214.6926 Tm
+(33) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 214.6926 Tm
+(    scanf\050\042\04599s\042\054 s1\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 205.6431 Tm
+(34) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 205.6431 Tm
+(    scanf\050\042\04599s\042\054 s2\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 196.5936 Tm
+(35) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 196.5936 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 187.5442 Tm
+(36) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 187.5442 Tm
+(    printf\050\042Length \075 \045d\134n\042\054 my\137strlen\050s1\051\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 178.4947 Tm
+(37) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 178.4947 Tm
+(    my\137strcpy\050d\054 s1\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 169.4452 Tm
+(38) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 169.4452 Tm
+(    printf\050\042Copied string \075 \045s\134n\042\054 d\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 160.3958 Tm
+(39) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 160.3958 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 151.3463 Tm
+(40) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 151.3463 Tm
+(    if\050my\137strcmp\050s1\054 s2\051 \075\075 0\051) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 142.2968 Tm
+(41) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 142.2968 Tm
+(        printf\050\042Strings are equal\042\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 133.2473 Tm
+(42) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 133.2473 Tm
+(    else) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 124.1979 Tm
+(43) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 124.1979 Tm
+(        printf\050\042Strings are not equal\042\051\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 115.1484 Tm
+(44) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 115.1484 Tm
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 106.0989 Tm
+(45) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 106.0989 Tm
+(    return 0\073) Tj
+T*
+ET
+0.541176 0.572549 0.603922 rg
+BT
+/F1 7.017598 Tf
+8.421117 TL
+ET
+BT
+1 0 0 1 395.1964 97.04947 Tm
+(46) Tj
+T*
+ET
+0.12549 0.145098 0.168627 rg
+BT
+/F3 7.417598 Tf
+8.901117 TL
+ET
+BT
+1 0 0 1 413 97.04947 Tm
+(\175) Tj
+T*
+ET
+0.94902 0.956863 0.964706 rg
+n
+375 52 436.8898 22 re
+f*
+0.294118 0.333333 0.388235 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 385 60 Tm
+(Upload Code as File) Tj
+T*
+ET
+BT
+1 0 0 1 515 60 Tm
+/F4 8 Tf
+9.6 TL
+(3) Tj
+/F1 8 Tf
+9.6 TL
+(  Test against custom input) Tj
+T*
+ET
+BT
+1 0 0 1 763.8738 60 Tm
+(Run Code) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 18 12 Tm
+() Tj
+T*
+ET
+BT
+1 0 0 1 801.7068 12 Tm
+(Page 9) Tj
+T*
+ET
+
+endstream
+endobj
+28 0 obj
+<<
+/Contents 29 0 R
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+29 0 obj
+<<
+/Length 1785
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.066667 0.094118 0.12549 rg
+n
+0 561.2756 841.8898 34 re
+f*
+1 1 1 rg
+BT
+/F2 13 Tf
+15.6 TL
+ET
+BT
+1 0 0 1 20 573.2756 Tm
+(HackerRank) Tj
+T*
+ET
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 105 574.2756 Tm
+(\174   Prepare     C     Introduction) Tj
+T*
+ET
+0.866667 0.898039 0.92549 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 816.1138 574.2756 Tm
+(C) Tj
+T*
+ET
+1 1 1 rg
+n
+20 45 801.8898 500.2756 re
+B*
+0.086275 0.513725 0.290196 rg
+BT
+/F2 17 Tf
+20.4 TL
+ET
+BT
+1 0 0 1 48 513.2756 Tm
+(Compilation Successful) Tj
+T*
+ET
+0.356863 0.396078 0.439216 rg
+BT
+/F1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 48 496.2756 Tm
+(Sample run \227 compare this result with your own HackerRank run) Tj
+T*
+ET
+0.968627 0.976471 0.984314 rg
+n
+48 92 745.8898 375.2756 re
+B*
+0.247059 0.282353 0.321569 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 68 450.2756 Tm
+(Input \050stdin\051) Tj
+T*
+ET
+BT
+/F3 10 Tf
+12 TL
+ET
+0.133333 0.133333 0.133333 rg
+BT
+1 0 0 1 75 430.2756 Tm
+(hello) Tj
+T*
+ET
+BT
+/F3 10 Tf
+12 TL
+ET
+0.133333 0.133333 0.133333 rg
+BT
+1 0 0 1 75 414.2756 Tm
+(hello) Tj
+T*
+ET
+0.247059 0.282353 0.321569 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 68 350.2756 Tm
+(Your Output \050stdout\051) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 328.2756 Tm
+(Length \075 5) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 312.2756 Tm
+(Copied string \075 hello) Tj
+T*
+ET
+BT
+/F5 10 Tf
+12 TL
+ET
+0.090196 0.419608 0.227451 rg
+BT
+1 0 0 1 75 296.2756 Tm
+(Strings are equal) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 68 65 Tm
+(Use Run Code in HackerRank to generate the genuine execution result for submission\056) Tj
+T*
+ET
+0.419608 0.447059 0.501961 rg
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 18 12 Tm
+() Tj
+T*
+ET
+BT
+1 0 0 1 797.8148 12 Tm
+(Page 10) Tj
+T*
+ET
+
+endstream
+endobj
+xref
+0 30
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000177 00000 n 
+0000000226 00000 n 
+0000000425 00000 n 
+0000006359 00000 n 
+0000006432 00000 n 
+0000006539 00000 n 
+0000006651 00000 n 
+0000006756 00000 n 
+0000006840 00000 n 
+0000006951 00000 n 
+0000007152 00000 n 
+0000008659 00000 n 
+0000008860 00000 n 
+0000017219 00000 n 
+0000017420 00000 n 
+0000019501 00000 n 
+0000019702 00000 n 
+0000025310 00000 n 
+0000025511 00000 n 
+0000027113 00000 n 
+0000027314 00000 n 
+0000034557 00000 n 
+0000034758 00000 n 
+0000036556 00000 n 
+0000036757 00000 n 
+0000049935 00000 n 
+0000050136 00000 n 
+trailer
+<<
+/Size 30
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+51974
+%%EOF
